@@ -1,0 +1,1104 @@
+2025-12-11T18:21:06.273267Z  INFO tailwindcss_oxide::scanner: Provided sources:
+2025-12-11T18:21:06.274084Z  INFO tailwindcss_oxide::scanner: Source: PublicSourceEntry { base: "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom", pattern: "**/*", negated: false }
+2025-12-11T18:21:06.274676Z  INFO tailwindcss_oxide::scanner: Optimized sources:
+2025-12-11T18:21:06.274709Z  INFO tailwindcss_oxide::scanner: Source: Auto { base: "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom" }
+2025-12-11T18:21:06.276871Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.280454Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-11T18:21:06.280894Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-11T18:21:06.281302Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-11T18:21:06.281502Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\globals.css"
+2025-12-11T18:21:06.281645Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\layout.tsx"
+2025-12-11T18:21:06.281781Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-11T18:21:06.282149Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\components.json"
+2025-12-11T18:21:06.282568Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\eslint.config.mjs"
+2025-12-11T18:21:06.282959Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-11T18:21:06.283241Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib\\utils.ts"
+2025-12-11T18:21:06.283421Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\next.config.ts"
+2025-12-11T18:21:06.283861Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\package.json"
+2025-12-11T18:21:06.284030Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\postcss.config.mjs"
+2025-12-11T18:21:06.284253Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-11T18:21:06.284687Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public\\file.svg"
+2025-12-11T18:21:06.284980Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public\\globe.svg"
+2025-12-11T18:21:06.285109Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public\\next.svg"
+2025-12-11T18:21:06.285286Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public\\vercel.svg"
+2025-12-11T18:21:06.285588Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public\\window.svg"
+2025-12-11T18:21:06.285958Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\README.md"
+2025-12-11T18:21:06.286094Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\tailwind.config.js"
+2025-12-11T18:21:06.286288Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\tsconfig.json"
+2025-12-11T18:21:06.286472Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-11T18:21:06.286488Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.286497Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.286503Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 17 file(s)
+2025-12-11T18:21:06.287278Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-11T18:21:06.287316Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-11T18:21:06.287280Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\postcss.config.mjs"
+2025-12-11T18:21:06.287432Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\next.config.ts"
+2025-12-11T18:21:06.287411Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib\\utils.ts"
+2025-12-11T18:21:06.287423Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public\\vercel.svg"
+2025-12-11T18:21:06.287411Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\layout.tsx"
+2025-12-11T18:21:06.287515Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\package.json"
+2025-12-11T18:21:06.287611Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public\\next.svg"
+2025-12-11T18:21:06.287620Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\tsconfig.json"
+2025-12-11T18:21:06.287662Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\README.md"
+2025-12-11T18:21:06.287682Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public\\globe.svg"
+2025-12-11T18:21:06.287723Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\tailwind.config.js"
+2025-12-11T18:21:06.287744Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public\\window.svg"
+2025-12-11T18:21:06.287887Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\eslint.config.mjs"
+2025-12-11T18:21:06.287942Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\components.json"
+2025-12-11T18:21:06.288112Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public\\file.svg"
+2025-12-11T18:21:06.288167Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-11T18:21:06.288178Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.288184Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.288705Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-11T18:21:06.288721Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-11T18:21:06.288728Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.288733Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-11T18:21:06.288854Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\globals.css"
+2025-12-11T18:21:06.288901Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-11T18:21:06.288912Z  INFO extract_candidates:extract_css_variables: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.288918Z  INFO extract_candidates:extract_css_variables:extract: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.288989Z  INFO extract_candidates:extract_css_variables:extract: tailwindcss_oxide::scanner: exit
+2025-12-11T18:21:06.289005Z  INFO extract_candidates:extract_css_variables: tailwindcss_oxide::scanner: exit
+2025-12-11T18:21:06.289290Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-11T18:21:06.289477Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.289487Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.293215Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-11T18:21:06.293793Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-11T18:21:06.295130Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-11T18:21:06.296533Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-11T18:21:06.298094Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-11T18:21:06.298250Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-11T18:21:06.298400Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.298417Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-11T18:21:06.304229Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-11T18:21:06.305472Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-11T18:21:06.307982Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-11T18:21:06.309836Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-11T18:21:06.311244Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-11T18:21:06.317827Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:17.163208Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:17.169473Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:17.170005Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:17.170805Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:17.172796Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:17.175328Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:17.179200Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:17.179232Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:17.179244Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:17.179253Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:25:17.179434Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:17.179461Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:17.179473Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:17.179482Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:17.180693Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:17.180714Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:17.181437Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:17.181682Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:17.181700Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:17.186780Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:17.187374Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:17.189338Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:17.190714Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:17.192107Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:17.192590Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:17.192734Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:17.192748Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:22.196819Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:22.201325Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:22.201919Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:22.202686Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:22.203559Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:22.204700Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:22.206136Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:22.206152Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:22.206160Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:22.206165Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:25:22.206332Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:22.206353Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:22.206363Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:22.206372Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:22.206727Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:22.206758Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:22.206864Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:22.207214Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:22.207328Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:22.211398Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:22.212029Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:22.213828Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:22.214997Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:22.216373Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:22.216583Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:22.216819Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:22.216842Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:27.559064Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:27.563281Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:27.563963Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:27.564824Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:27.565988Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:27.567482Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:27.569283Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:27.569305Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:27.569316Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:27.569325Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:25:27.569495Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:27.569515Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:27.569525Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:27.569533Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:27.570335Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:27.570353Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:27.571501Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:27.571739Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:27.571755Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:27.575740Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:27.576432Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:27.577925Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:27.579080Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:27.580444Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:27.580621Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:27.580778Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:27.580797Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:33.127790Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:33.132703Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:33.133492Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:33.134417Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:33.135673Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:33.137272Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:33.139603Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:33.139625Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:33.139637Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:33.139647Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:25:33.139815Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:33.139834Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:33.139846Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:33.139856Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:33.142402Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:33.142423Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:33.142692Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:33.142925Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:33.142943Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:33.147727Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:33.148188Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:33.149581Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:33.150738Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:33.152155Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:33.152286Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:33.152437Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:33.152453Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:55.706643Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:55.710452Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:55.710906Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:55.711564Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:55.712613Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:55.713771Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:55.715163Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:55.715178Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:55.715186Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:55.715191Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:25:55.715320Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:55.715339Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:55.715347Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:55.715353Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:55.715555Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:55.715590Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:55.715665Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:55.716009Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:55.716041Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:55.720871Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:55.721576Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:55.723711Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:55.725693Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:55.727563Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:55.727684Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:55.727824Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:55.727839Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:59.599294Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:59.604152Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:59.604814Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:59.605732Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:59.606984Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:59.608853Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:59.610629Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:59.610648Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:59.610658Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:59.610665Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:25:59.610811Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:25:59.610896Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:59.610911Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:59.610920Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:59.611109Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:59.611128Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:59.611222Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:59.611429Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:59.611444Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:59.615916Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:25:59.616603Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:25:59.618728Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:25:59.620496Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:25:59.622685Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:59.622835Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:25:59.622967Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:25:59.622984Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:20.912982Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:20.916627Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:20.917148Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:20.917820Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:20.918682Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:20.919822Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:20.921907Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:20.921936Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:20.921948Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:20.921957Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:26:20.922133Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:20.922152Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:20.922162Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:20.922171Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:20.922312Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:20.922327Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:20.922394Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:20.922616Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:20.922632Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:20.927871Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:20.928498Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:20.929915Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:20.931078Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:20.932465Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:20.932835Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:20.933005Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:20.933027Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:31.421057Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:31.426221Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:31.426676Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:31.427310Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:31.428128Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:31.429367Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:31.430676Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:31.430692Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:31.430700Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:31.430705Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:26:31.430842Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:31.430861Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:31.430869Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:31.430875Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:31.431076Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:31.431106Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:31.431219Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:31.431538Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:31.431556Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:31.435730Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:31.436313Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:31.438035Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:31.439180Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:31.440501Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:31.440848Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:31.440951Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:31.440964Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:42.585192Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:42.589391Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:42.590034Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:42.590782Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:42.591614Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:42.592732Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:42.594163Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:42.594178Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:42.594185Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:42.594191Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:26:42.594312Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:42.594325Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:42.594332Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:42.594338Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:42.594592Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:42.594636Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:42.594706Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:42.595061Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:42.595082Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:42.598501Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:42.598942Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:42.600309Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:42.601429Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:42.602781Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:42.602935Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:42.603033Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:42.603048Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:43.901176Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:43.905646Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:43.906258Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:43.907107Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:43.908063Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:43.909343Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:43.910980Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:43.911002Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:43.911015Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:43.911025Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:26:43.911204Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:43.911224Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:43.911236Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:43.911247Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:43.913720Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:43.913746Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:43.913933Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:43.914168Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:43.914185Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:43.918835Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:43.919329Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:43.920827Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:43.922048Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:43.923609Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:43.923775Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:43.923877Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:43.923890Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:47.283973Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:47.288792Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:47.289505Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:47.290468Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:47.291797Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:47.293566Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:47.295512Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:47.295533Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:47.295541Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:47.295547Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:26:47.295684Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:47.295709Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:47.295721Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:47.295727Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:47.295938Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:47.295955Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:47.296021Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:47.296237Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:47.296250Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:47.300081Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:47.300517Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:47.301858Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:47.302969Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:47.304283Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:47.304392Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:47.304482Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:47.304496Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:51.332100Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:51.336310Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:51.336774Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:51.337419Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:51.338259Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:51.339878Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:51.342920Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:51.342949Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:51.342961Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:51.342969Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:26:51.343147Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:51.343167Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:51.343177Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:51.343186Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:51.348688Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:51.348887Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:51.349453Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:51.349708Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:51.349726Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:51.353615Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:51.354074Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:51.355504Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:51.356638Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:51.357990Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:51.358111Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:51.358211Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:51.358225Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:55.247490Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:55.251527Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:55.252191Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:55.253068Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:55.253912Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:55.255063Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:55.256486Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:55.256505Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:55.256517Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:55.256525Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:26:55.256670Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:55.256684Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:55.256692Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:55.256698Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:55.256948Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:55.256983Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:55.257064Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:55.257430Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:55.257451Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:55.261413Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:55.262204Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:55.263916Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:55.265041Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:55.266358Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:55.266508Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:55.266617Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:55.266634Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:58.754947Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:58.759320Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:58.759949Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:58.760587Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:58.761408Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:58.762523Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:58.763844Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:58.763858Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:58.763866Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:58.763872Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:26:58.763993Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:26:58.764012Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:58.764019Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:58.764025Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:58.764328Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:58.764350Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:58.764390Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:58.764605Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:58.764620Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:58.768872Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:26:58.769587Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:26:58.771964Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:26:58.773636Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:26:58.775091Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:58.775199Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:26:58.775311Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:26:58.775326Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:08.654935Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:08.659114Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:27:08.659572Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:27:08.660327Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:27:08.661359Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:27:08.662566Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:27:08.663924Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:08.663939Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:08.663947Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:08.663953Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:27:08.664076Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:27:08.664090Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:08.664097Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:08.664107Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:08.664366Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:08.664402Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:08.664465Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:08.664823Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:08.664847Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:08.669775Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:27:08.670420Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:27:08.672652Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:27:08.674430Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:27:08.676155Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:08.676336Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:08.676507Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:08.676524Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:10.124141Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:10.128893Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:27:10.129564Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:27:10.130422Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:27:10.131305Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:27:10.132453Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:27:10.134448Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:10.134468Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:10.134476Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:10.134483Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:27:10.134619Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:27:10.134638Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:10.134647Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:10.134654Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:10.134804Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:10.134827Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:10.134939Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:10.135187Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:10.135203Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:10.138616Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:27:10.139201Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:27:10.140703Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:27:10.141862Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:27:10.143322Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:10.143492Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:10.143672Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:10.143689Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:17.759932Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:17.763966Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:27:17.764419Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:27:17.765044Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:27:17.765904Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:27:17.767115Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:27:17.768509Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:17.768524Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:17.768532Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:17.768538Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:27:17.768672Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\page.tsx"
+2025-12-12T01:27:17.768691Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:17.768699Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:17.768705Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:17.768889Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:17.768911Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:17.768966Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:17.769204Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:17.769221Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:17.773687Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:27:17.774745Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:27:17.776891Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:27:17.778707Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:27:17.780409Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:17.780558Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:17.780681Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:17.780695Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:52.619180Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:52.623319Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:27:52.623829Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:27:52.624195Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:27:52.625596Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:27:52.626781Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:27:52.628162Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:52.628179Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:52.628187Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:52.628193Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:27:52.628325Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:27:52.628341Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:52.628348Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:52.628354Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:52.628544Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:52.628563Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:52.628624Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:52.628853Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:52.628866Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:52.632152Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:27:52.632602Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:27:52.633967Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:27:52.635088Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:27:52.636620Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:52.636777Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:52.636889Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:52.636902Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:55.777371Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:55.782416Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:27:55.783086Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:27:55.783558Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:27:55.785286Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:27:55.787076Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:27:55.788855Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:55.788873Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:55.788881Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:55.788887Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:27:55.789032Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:27:55.789051Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:55.789059Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:55.789065Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:55.789238Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:55.789261Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:55.789314Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:55.789533Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:55.789546Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:55.793012Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:27:55.793723Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:27:55.795459Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:27:55.797015Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:27:55.799201Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:55.799334Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:27:55.799449Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:27:55.799468Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:06.043792Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:06.049368Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:06.050036Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:06.050553Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:06.052270Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:06.053979Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:06.055397Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:06.055413Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:06.055422Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:06.055427Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:28:06.055557Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:06.055572Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:06.055579Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:06.055584Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:06.055757Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:06.055793Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:06.055886Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:06.056170Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:06.056181Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:06.060049Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:06.060601Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:06.062624Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:06.064346Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:06.066505Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:06.066646Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:06.066773Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:06.066790Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:12.089938Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:12.094553Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:12.095211Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:12.095822Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:12.097605Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:12.099367Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:12.100955Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:12.100972Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:12.100980Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:12.100985Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:28:12.101143Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:12.101163Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:12.101171Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:12.101177Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:12.101314Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:12.101337Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:12.101426Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:12.101658Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:12.101675Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:12.105860Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:12.106478Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:12.108472Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:12.110211Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:12.112711Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:12.113738Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:12.113855Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:12.113871Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:15.894540Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:15.898765Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:15.899242Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:15.899633Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:15.901696Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:15.903015Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:15.904373Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:15.904388Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:15.904396Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:15.904402Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:28:15.904528Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:15.904549Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:15.904557Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:15.904563Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:15.904733Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:15.904769Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:15.904841Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:15.905201Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:15.905229Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:15.908991Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:15.909436Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:15.910845Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:15.912463Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:15.914824Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:15.915093Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:15.915215Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:15.915233Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:19.333813Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:19.338459Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:19.338941Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:19.339276Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:19.340399Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:19.341535Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:19.343071Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:19.343087Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:19.343096Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:19.343102Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:28:19.343229Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:19.343247Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:19.343255Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:19.343262Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:19.343474Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:19.343509Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:19.343545Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:19.343781Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:19.343798Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:19.347629Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:19.348581Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:19.350690Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:19.352428Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:19.354537Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:19.354740Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:19.354862Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:19.354877Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:20.808886Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:20.813921Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:20.814605Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:20.815207Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:20.817108Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:20.818708Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:20.820823Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:20.820845Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:20.820857Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:20.820865Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:28:20.821035Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:20.821068Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:20.821088Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:20.821100Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:20.821298Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:20.821318Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:20.822589Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:20.822816Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:20.822830Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:20.827465Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:20.828192Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:20.830060Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:20.831220Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:20.832759Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:20.832921Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:20.833091Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:20.833115Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:24.548819Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:24.553462Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:24.554060Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:24.554597Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:24.556189Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:24.557534Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:24.558870Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:24.558885Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:24.558894Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:24.558900Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:28:24.559037Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:28:24.559059Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:24.559070Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:24.559078Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:24.559268Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:24.559304Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:24.559362Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:24.559693Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:24.559710Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:24.562838Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:28:24.563283Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:28:24.564650Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:28:24.565793Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:28:24.567117Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:24.567241Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:28:24.567364Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:28:24.567379Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:04.381423Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:04.385936Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:29:04.387035Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:29:04.387641Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:29:04.389504Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:29:04.391256Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:29:04.393187Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:04.393217Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:04.393230Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:04.393238Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:29:04.393387Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:29:04.393404Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:04.393411Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:04.393417Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:04.393574Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:04.393597Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:04.393664Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:04.393914Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:04.393928Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:04.399222Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:29:04.399896Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:29:04.401365Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:29:04.402602Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:29:04.404306Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:04.404525Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:04.404722Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:04.404739Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:10.987226Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:10.992099Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:29:10.992786Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:29:10.993280Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:29:10.994730Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:29:10.996098Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:29:10.997526Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:10.997542Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:10.997550Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:10.997556Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:29:10.997688Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:29:10.997710Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:10.997718Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:10.997724Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:10.997898Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:10.997916Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:10.997972Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:10.998199Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:10.998213Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:11.001657Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:29:11.002282Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:29:11.003643Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:29:11.004757Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:29:11.006094Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:11.006235Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:29:11.006363Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:29:11.006380Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:00.844750Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:00.849260Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:35:00.849855Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:35:00.850248Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:35:00.851745Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:35:00.853839Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:35:00.856776Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:00.856812Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:00.856825Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:00.856834Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:35:00.857026Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:35:00.857052Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:00.857065Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:00.857076Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:00.857261Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:00.857285Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:00.857456Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:00.857968Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:00.857988Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:00.862115Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:35:00.862704Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:35:00.864422Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:35:00.865840Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:35:00.867337Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:00.867496Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:00.867708Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:00.867727Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:03.223765Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:03.228096Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:35:03.228576Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:35:03.228918Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:35:03.230447Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:35:03.231643Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:35:03.233266Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:03.233282Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:03.233290Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:03.233296Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:35:03.233439Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:35:03.233454Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:03.233461Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:03.233467Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:03.233687Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:03.233723Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:03.233812Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:03.234073Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:03.234089Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:03.237793Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:35:03.238396Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:35:03.239929Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:35:03.241145Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:35:03.242643Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:03.242797Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:03.242930Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:03.242942Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:14.959298Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:14.963874Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:35:14.964609Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:35:14.965134Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:35:14.966918Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:35:14.968348Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:35:14.969800Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:14.969816Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:14.969824Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:14.969830Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:35:14.969969Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:35:14.969984Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:14.969991Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:14.969997Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:14.971004Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:14.971144Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:14.971247Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:14.971611Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:14.971632Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:14.976090Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:35:14.976696Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:35:14.978567Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:35:14.979808Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:35:14.981232Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:14.981399Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:14.981592Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:14.981610Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:19.382164Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:19.386236Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:35:19.386689Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:35:19.387027Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:35:19.388159Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:35:19.389383Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:35:19.391133Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:19.391158Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:19.391166Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:19.391172Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:35:19.391314Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:35:19.391335Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:19.391348Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:19.391359Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:19.391518Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:19.391553Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:19.391653Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:19.391933Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:19.391948Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:19.395308Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:35:19.396354Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:35:19.398197Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:35:19.399846Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:35:19.402685Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:19.402831Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:19.402973Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:19.402986Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:21.282544Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:21.286419Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:35:21.286881Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:35:21.287223Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:35:21.288422Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:35:21.290025Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:35:21.291589Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:21.291607Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:21.291615Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:21.291621Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:35:21.291762Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:35:21.291778Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:21.291786Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:21.291796Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:21.291941Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:21.291963Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:21.292016Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:21.292261Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:21.292280Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:21.295577Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:35:21.296039Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:35:21.297983Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:35:21.299772Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:35:21.301854Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:21.302028Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:35:21.302266Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:35:21.302296Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:02.194353Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:02.199875Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:02.200547Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:02.201081Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:02.203292Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:02.205380Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:02.209138Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:02.209167Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:02.209181Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:02.209192Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:36:02.209357Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:02.209380Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:02.209392Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:02.209403Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:02.209623Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:02.209661Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:02.210006Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:02.210247Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:02.210265Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:02.214789Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:02.215317Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:02.216711Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:02.217921Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:02.219278Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:02.219409Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:02.219631Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:02.219656Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:13.127314Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:13.132237Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:13.132731Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:13.133299Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:13.135102Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:13.136918Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:13.139033Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:13.139051Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:13.139060Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:13.139066Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:36:13.139218Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:13.139241Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:13.139254Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:13.139263Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:13.139450Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:13.139472Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:13.139554Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:13.139929Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:13.139949Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:13.143361Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:13.143798Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:13.145172Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:13.147153Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:13.149229Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:13.149462Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:13.149612Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:13.149634Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:16.682809Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:16.688451Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:16.689142Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:16.689678Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:16.691641Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:16.693425Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:16.695605Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:16.695635Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:16.695648Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:16.695658Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:36:16.695836Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:16.695858Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:16.695870Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:16.695880Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:16.696021Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:16.696041Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:16.699244Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:16.699732Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:16.699758Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:16.704488Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:16.705125Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:16.706951Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:16.708790Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:16.710742Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:16.710879Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:16.711053Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:16.711065Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:25.964124Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:25.968878Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:25.969574Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:25.969967Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:25.971561Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:25.973074Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:25.974489Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:25.974506Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:25.974514Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:25.974520Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:36:25.974645Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:25.974660Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:25.974668Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:25.974674Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:25.974819Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:25.974879Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:25.974958Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:25.975255Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:25.975272Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:25.978926Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:25.979373Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:25.981013Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:25.982266Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:25.983698Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:25.983853Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:25.983988Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:25.984002Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:38.761003Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:38.765145Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:38.765687Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:38.766065Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:38.767209Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:38.768332Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:38.769819Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:38.769834Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:38.769842Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:38.769848Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:36:38.769968Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:38.770019Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:38.770030Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:38.770036Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:38.770238Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:38.770282Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:38.770364Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:38.770687Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:38.770699Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:38.774167Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:38.774876Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:38.776412Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:38.777503Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:38.778965Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:38.779079Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:38.779230Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:38.779242Z  INFO get_globs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:43.615205Z  INFO scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:43.620789Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:43.621438Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:43.621934Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:43.623303Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:43.624695Z  INFO scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:43.626376Z  INFO scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:43.626397Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:43.626407Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:43.626414Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2025-12-12T01:36:43.626623Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components\\RegistrationForm.tsx"
+2025-12-12T01:36:43.626650Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:43.626667Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:43.626679Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:43.626924Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:43.626949Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:43.627059Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:43.627638Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:43.627724Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:43.632429Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app"
+2025-12-12T01:36:43.633165Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\app\\components"
+2025-12-12T01:36:43.635239Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\lib"
+2025-12-12T01:36:43.636634Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "C:\\Users\\yarah\\OneDrive\\Desktop\\Final React Project\\icom\\public"
+2025-12-12T01:36:43.638257Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:43.638452Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-12-12T01:36:43.638742Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-12-12T01:36:43.638765Z  INFO get_globs: tailwindcss_oxide::scanner: exit
